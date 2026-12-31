@@ -1,0 +1,20 @@
+MierComputer GPIO. Empty line to stop.
+pin = 2
+mode (0 low, 1 high, 2 input, 3 input with pull-up) = 1
+GPIO4-0 = 00100
+pin = 0
+mode (0 low, 1 high, 2 input, 3 input with pull-up) = 0
+GPIO4-0 = 00100
+pin = 4
+mode (0 low, 1 high, 2 input, 3 input with pull-up) = 3
+GPIO4-0 = 10100
+pin = 2
+mode (0 low, 1 high, 2 input, 3 input with pull-up) = 2
+GPIO4-0 = 10000
+pin = 2
+mode (0 low, 1 high, 2 input, 3 input with pull-up) = 0
+GPIO4-0 = 10000
+pin = 7
+mode (0 low, 1 high, 2 input, 3 input with pull-up) = 1
+pin 0 - 4, mode 0 - 3
+pin = 

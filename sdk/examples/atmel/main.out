@@ -1,0 +1,45 @@
+   0  A short history of Atmel and the AT90S1200
+
+  44  In 1984, George Perlegos founded Atmel in San Jose, California,
+ 108  together with his brother Gust and T.C. Wu. George had worked in the
+ 177  memory group of Intel in the 1970s, where he co-invented the 2708
+ 243  EPROM and created the 2716. Before Atmel, he co-founded Seeq
+ 304  Technology to make EPROM memory. The name Atmel is an acronym for
+ 370  "advanced technology for memory and logic".
+
+ 415  Atmel started as a fabless company with little capital. Sanyo and
+ 481  General Instrument made its wafers. Its first memory products used
+ 548  less power than those of its competitors. In 1989, Atmel bought a
+ 614  fabrication plant from Honeywell in Colorado Springs. More plants in
+ 683  Europe followed in the 1990s.
+
+ 714  In 1994, Atmel made its first flash microcontroller, based on the
+ 780  Intel 8051. Flash memory let users erase and program the chip again
+ 848  in the circuit.
+
+ 865  At the same time in Trondheim, Norway, two students at the Norwegian
+ 934  Institute of Technology, Alf-Egil Bogen and Vegard Wollan, designed a
+1004  new 8-bit RISC processor. They started the project around 1991 under
+1073  the name uRISC, and continued it at Nordic VLSI, now Nordic
+1133  Semiconductor. They worked closely with the compiler writers of IAR
+1201  Systems, so that C code compiles to an efficient set of instructions.
+1271  Atmel bought the design and set up Atmel Norway, where Bogen and
+1336  Wollan continued their work. The new architecture got the name AVR.
+1404  Atmel says that AVR is not an acronym, but many people read it as
+1470  "Alf and Vegard's RISC".
+
+1496  The first AVR prototype demo board is small: a prototype die in a
+1562  ceramic package, four red LEDs, a push button and a coin cell.
+
+1626  In 1997, Atmel released the first AVR: the AT90S1200. It has 32
+1690  general purpose registers, 1 KiB of flash memory for the program,
+1756  64 bytes of EEPROM and no RAM at all. It runs at up to 12 MHz and
+1822  comes in a 20-pin package.
+
+1850  Many more AVR chips followed, from the small ATtiny to the ATmega.
+1917  In 2016, Microchip Technology bought Atmel for about 3.56 billion
+1983  US dollars, and the AVR line continues under the Microchip name.
+
+2049  This text is longer than 1 KiB, so the AT90S1200 cannot hold the
+2114  program that prints it.
+2138 bytes of text.
