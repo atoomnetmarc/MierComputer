@@ -13,6 +13,8 @@ python3 -m http.server -d miercomputer-demo
 
 Open <http://localhost:8000>.
 
+`www/demo.css` gives the page the look of [DevicePortal](https://github.com/atoomnetmarc/DevicePortal).
+
 ## Build and run
 
 You need [Emscripten](https://emscripten.org/) and curl. First build MierComputer with the steps in the [README](../README.md), with `RVE` set. Then run in this folder:

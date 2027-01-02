@@ -6,33 +6,34 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="xterm.css">
   <title>MierComputer demo</title>
+  <link rel="stylesheet" href="demo.css">
   <style>
-    body { margin: 0 auto; padding: 1.5rem; max-width: 1400px; font: 16px/1.5 system-ui, sans-serif; background: #0c0b0b; color: #e8e8e8; }
-    h1 { margin: 0; font-size: 1.5rem; }
-    a { color: #ffa866; }
-    main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem 0; }
-    canvas#board { display: block; width: 100%; max-width: 560px; margin: 0 auto; }
-    #terminal { padding: .5rem; background: #000; border: 1px solid #333; border-radius: 6px; overflow: hidden; }
-    #controls, #keys { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 0 .75rem; }
-    #keys { margin: .75rem 0 0; }
-    #text { margin: 0 0 .75rem; }
-    #status.error { color: #ff8080; }
-    select, button { padding: .4rem .6rem; font-size: 1rem; }
+    :root { --accent: #ffa866; }
+    body { max-width: 1400px; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; margin: .75rem 0; }
+    main .card { margin: 0; }
+    #board { width: 100%; max-width: 560px; max-height: none; }
+    #terminal { padding: .5rem; background: #000; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; }
+    #controls { justify-content: start; }
+    #keys { display: flex; flex-wrap: wrap; gap: .5rem; }
     button { touch-action: manipulation; }
-    #riscv { border: 0; border-radius: 4px; background: #ffa866; color: #1a1005; font-weight: bold; cursor: pointer; }
-    #layers { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin: 0 0 .75rem; padding: 0; list-style: none; }
+    #riscv { border-color: var(--accent); background: var(--accent); color: #111; font-weight: 600; }
+    #layers { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-bottom: 0; padding: 0; list-style: none; }
     #layers[hidden] { display: none; }
-    #layers li { position: relative; padding: .15rem .6rem; border: 1px solid #ffa866; border-radius: 4px; color: #ffa866; }
+    #layers li { position: relative; padding: .15rem .6rem; border: 1px solid var(--accent); border-radius: 4px; color: var(--accent); }
     #layers li + li::before { content: "\2192"; position: absolute; right: calc(100% + .3rem); }
     @media (min-width: 1000px) { main { grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); align-items: start; } }
   </style>
 </head>
 <body>
-  <h1>MierComputer demo</h1>
-  <p>An 8-bit computer with a 32-bit address space, in 1 KiB of flash. An AT90S1200, an 8-bit AVR from the nineties without RAM, runs the <a href="https://github.com/atoomnetmarc/MierComputer">MierComputer interpreter</a>. The programs are written in C. Your browser simulates the chip, both memories and the serial port.</p>
+  <header>
+    <h1>MierComputer demo</h1>
+    <span id="status" role="status">Loading...</span>
+  </header>
+  <p class="card">An 8-bit computer with a 32-bit address space, in 1 KiB of flash. An AT90S1200, an 8-bit AVR from the nineties without RAM, runs the <a href="https://github.com/atoomnetmarc/MierComputer">MierComputer interpreter</a>. The programs are written in C. Your browser simulates the chip, both memories and the serial port.</p>
   <main>
     <canvas id="board" role="img" aria-label="MierComputer board with a power LED, a status LED and two UART LEDs"></canvas>
-    <div>
+    <div class="card">
       <div id="controls">
         <label for="program">Program</label>
         <select id="program"></select>
@@ -49,7 +50,6 @@
       <p id="text"></p>
       <div id="terminal"></div>
       <div id="keys"></div>
-      <p id="status" role="status">Loading...</p>
     </div>
   </main>
   <footer>
